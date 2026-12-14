@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beijing family itinerary · 北京行程</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1d1514;--mute:#6b5d5a;--red:#c41e1e;--red2:#a51515;--gold:#f2b705;--line:#eee2df;--soft:#fbf3f1}
+@media(prefers-color-scheme:dark){:root{--bg:#160b0a;--ink:#f4ece9;--mute:#b8a8a4;--red2:#7d1212;--line:#3a2522;--soft:#21110f}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:900}
+.sub{font-size:18px;opacity:.95;margin:0 0 20px}
+.langs{display:flex;gap:8px;flex-wrap:wrap}
+.langs button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a0a0a}
+.langs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+svg.gate{width:100%;height:auto;display:block}
+.facts{background:var(--red2);color:#fff}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px 32px}
+.fg div b{display:block;font-size:14px;opacity:.8;font-weight:500}
+.fg div span{font-size:17px;font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:6px 10px;border-radius:14px;background:var(--soft)}
+nav a.x{background:var(--gold);color:#2a0a0a}
+.day{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}
+.dh .n{font-size:44px;line-height:1;font-weight:900;color:var(--red)}
+.dh .w{font-weight:700}
+.dh .tag{display:inline-block;margin-top:6px;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--gold);color:#2a0a0a;font-weight:700}
+.dh .city{font-size:14px;color:var(--mute)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px}
+.t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--red)}
+.ti{font-weight:700;font-size:17px}
+.pl{font-size:15px}
+.nt{font-size:14px;color:var(--mute)}
+.free{color:var(--mute);font-style:italic}
+a.mo{color:var(--red);font-weight:700;text-decoration:none;white-space:nowrap;margin-inline-start:6px}a.mo:hover{text-decoration:underline}
+@media(prefers-color-scheme:dark){a.mo{color:#ff7b6b}}
+.tips{background:var(--soft)}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 36px}
+.tg h3{margin:0 0 4px;font-size:17px;color:var(--red)}
+.tg p{margin:0}
+footer{font-size:14px;color:var(--mute)}
+h2{font-size:clamp(24px,3vw,32px);margin:0 0 8px;line-height:1.1}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero svg{max-width:420px}.day{grid-template-columns:1fr;gap:10px}.dh{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.dh .n{font-size:32px}li{grid-template-columns:60px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1 id="h1">Peking &amp; Xi'an mit der Familie</h1>
+   <p class="sub" id="sub">22. Dezember 2026 – 6. Januar 2027 · vorläufiger Reiseplan</p>
+   <div class="langs" role="group" aria-label="Language">
+    <button id="l-de" data-l="de">Deutsch</button>
+    <button id="l-en" data-l="en">English</button>
+    <button id="l-zh" data-l="zh">中文</button>
+   </div>
+  </div>
+  <svg class="gate" viewBox="0 0 400 260" aria-hidden="true">
+   <rect x="0" y="232" width="400" height="28" fill="#8f1010"/>
+   <rect x="40" y="150" width="320" height="84" fill="#9e1313"/>
+   <rect x="40" y="150" width="320" height="10" fill="#7a0d0d"/>
+   <path d="M168 234v-44a32 32 0 0 1 64 0v44z" fill="#5c0a0a"/>
+   <path d="M78 234v-30a18 18 0 0 1 36 0v30zM286 234v-30a18 18 0 0 1 36 0v30z" fill="#5c0a0a"/>
+   <rect x="70" y="104" width="260" height="46" fill="#b31717"/>
+   <g fill="#f6d36b">
+    <rect x="84" y="112" width="8" height="38"/><rect x="128" y="112" width="8" height="38"/><rect x="172" y="112" width="8" height="38"/><rect x="220" y="112" width="8" height="38"/><rect x="264" y="112" width="8" height="38"/><rect x="308" y="112" width="8" height="38"/>
+   </g>
+   <path d="M30 108 Q200 88 370 108 L350 92 Q200 74 50 92Z" fill="#f2b705"/>
+   <path d="M50 92 Q200 74 350 92 L330 70 Q200 56 70 70Z" fill="#d99a00"/>
+   <rect x="110" y="40" width="180" height="32" fill="#b31717"/>
+   <path d="M80 44 Q200 26 320 44 L300 28 Q200 14 100 28Z" fill="#f2b705"/>
+   <path d="M100 28 Q200 14 300 28 L280 12 Q200 2 120 12Z" fill="#d99a00"/>
+   <rect x="182" y="46" width="36" height="20" fill="#1a3a6b"/>
+   <g fill="#fff" opacity=".85"><circle cx="40" cy="30" r="2"/><circle cx="360" cy="56" r="2.5"/><circle cx="340" cy="20" r="1.6"/><circle cx="70" cy="62" r="1.8"/></g>
+  </svg>
+ </div>
+</header>
+<section class="band facts">
+ <div class="wrap fg" id="facts"></div>
+</section>
+<nav><div class="scroll" id="nav"></div></nav>
+<main class="band"><div class="wrap" id="days"></div></main>
+<section class="band tips"><div class="wrap"><h2 id="th"></h2><div class="tg" id="tips"></div></div></section>
+<footer class="band"><div class="wrap" id="foot"></div></footer>
+<script>
+{
+const L={
+de:{h1:"Peking & Xi'an mit der Familie",sub:"22. Dezember 2026 – 6. Januar 2027 · vorläufiger Reiseplan",th:"Gut zu wissen",foot:"Vorläufig – Zeiten können sich noch ändern. Fahrzeiten sind Schätzungen. Stand: 14. Dezember 2026.",wd:["So","Mo","Di","Mi","Do","Fr","Sa"],mo:["Jan.","Feb.","März","Apr.","Mai","Juni","Juli","Aug.","Sep.","Okt.","Nov.","Dez."],free:"Freier Tag – Pläne noch offen",bj:"Peking",xa:"Xi'an",fl:"Flug",
+facts:[["Hotel in Peking","Pan Pacific Beijing · 北京泛太平洋酒店 · panpacific.com/beijing"],["Adresse für Taxi","西城区华远街2号"],["Xi'an (27.–29. Dez.)","钟楼开元名都酒店 · deutschsprachige Reiseleiterin Vivian 齐薇, +86 186 9189 9533"],["Rückflug","HU 489 · Mi 6. Jan., 03:20 ab PEK T2"]]},
+en:{h1:"Beijing & Xi'an with the family",sub:"22 December 2026 – 6 January 2027 · preliminary itinerary",th:"Good to know",foot:"Preliminary – times may still change. Travel times are estimates. As of 14 December 2026.",wd:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],mo:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],free:"Free day – plans still open",bj:"Beijing",xa:"Xi'an",fl:"Flight",
+facts:[["Hotel in Beijing","Pan Pacific Beijing · 北京泛太平洋酒店 · panpacific.com/beijing"],["Address for taxis","西城区华远街2号"],["Xi'an (27–29 Dec)","钟楼开元名都酒店 · German-speaking guide Vivian 齐薇, +86 186 9189 9533"],["Flight home","HU 489 · Wed 6 Jan, 03:20 from PEK T2"]]},
+zh:{h1:"全家北京·西安之旅",sub:"2026年12月22日 – 2027年1月6日 · 初步行程",th:"温馨提示",foot:"初步行程，时间可能调整；交通时间为估算。更新于2026年12月14日。",wd:["周日","周一","周二","周三","周四","周五","周六"],mo:null,free:"自由活动日——安排待定",bj:"北京",xa:"西安",fl:"航班",
+facts:[["北京酒店","北京泛太平洋酒店 Pan Pacific Beijing · panpacific.com/beijing"],["酒店地址","西城区华远街2号"],["西安（12月27–29日）","钟楼开元名都酒店 · 德语导游 齐薇 Vivian，186 9189 9533"],["回程航班","HU 489 · 1月6日（周三）03:20 首都机场T2起飞"]]}
+};
+const T=(de,en,zh)=>({de,en,zh});
+const D=[
+["2026-12-21","bj",[
+ ["12:55",T("Abflug Berlin → Peking","Depart Berlin → Beijing","柏林飞往北京"),"HU 490 · BER T1",T("Ankunft am nächsten Morgen um 05:05","Arrives next morning at 05:05","次日05:05抵达")]]],
+["2026-12-22","bj",[
+ ["05:05",T("Landung in Peking","Land in Beijing","抵达北京"),"首都机场T2航站楼 Capital Airport T2",T("Mit dem Auto zum Hotel, ca. 45–60 Min. im Berufsverkehr","Car to the hotel, about 45–60 min in rush hour","乘车前往酒店，早高峰约45–60分钟")],
+ ["08:00",T("Check-in im Hotel","Hotel check-in","酒店入住"),"北京泛太平洋酒店",T("Zimmer sind schon ab 21.12. gebucht","Rooms are booked from 21 Dec","房间自12月21日起已预订")],
+ ["09:00",T("Frühstück in der Nähe","Breakfast nearby","酒店附近早餐"),"西单 Xidan",T("Ein paar Minuten zu Fuß","A few minutes' walk","步行几分钟")],
+ ["14:00",T("Massage im Hotel – Mami, Papi, Omi, Alex","Massage at the hotel – Mami, Papi, Omi, Alex","酒店按摩——妈妈、爸爸、奶奶、Alex"),"北京泛太平洋酒店",T("Genaue Uhrzeit folgt","Exact time to follow","具体时间待定")],
+ ["15:00",T("TT: Termin für neuen Reisepass","TT: passport appointment","TT：办理护照"),"西城出入境接待大厅 · 西城区新壁街3号",""],
+ ["18:00",T("Joy City entdecken & Abendessen","Explore Joy City & dinner","逛大悦城、晚餐"),"西单大悦城 Joy City",T("Einkaufszentrum direkt neben dem Hotel","Mall right next to the hotel","酒店旁边的商场")]]],
+["2026-12-23","bj",[
+ ["13:30",T("Chinesisches Nationalmuseum (Nachmittag)","National Museum of China (afternoon)","中国国家博物馆（下午场）"),"中国国家博物馆 · 东长安街16号（天安门广场东侧）",T("Riesige Sammlung chinesischer Geschichte, viele Besucher · Eintritt frei, Reisepass mitnehmen · Auto ca. 15 Min. / U-Bahn Linie 1 bis 天安门东 · 🎟 Schwer zu bekommen! Buchen: Mi 16.12., genau 17:00 (WeChat 国家博物馆), Zeitfenster 13:30–16:00","Huge collection of Chinese history, busy · Free entry, bring passports · about 15 min by car / Subway Line 1 to 天安门东 · 🎟 Hard to get! Book: Wed 16 Dec, exactly 17:00 (WeChat 国家博物馆), slot 13:30–16:00","中国历史文物大馆，人多 · 免费参观，需携带护照 · 车程约15分钟 / 地铁1号线至天安门东 · 🎟 很难抢！预约：12月16日（周三）17:00整（微信“国家博物馆”），选13:30–16:00场次")],
+ ["17:00",T("Tiananmen-Platz in der Abenddämmerung","Tiananmen Square at dusk","天安门广场夜景"),"天安门广场",T("Direkt vor dem Museum · Sonnenuntergang ca. 16:55, danach Beleuchtung · Zutritt zum Platz evtl. extra (kostenlos) zu buchen – wird noch geprüft","Right outside the museum · sunset about 16:55, then the lights come on · entering the square may need a separate free booking – still checking","就在博物馆门口 · 约16:55日落，随后亮灯 · 进入广场可能需另行免费预约——待确认")]]],
+["2026-12-24","bj",[
+ ["10:00",T("Ruhiger Tag – Xidan rund ums Hotel erkunden","Easy day – explore Xidan around the hotel","轻松的一天——在酒店周边西单逛逛"),"西单 Xidan",T("Ausschlafen, in eigenem Tempo bummeln, zwischendurch im Hotel ausruhen · alles zu Fuß","Sleep in, wander at your own pace, rest at the hotel whenever you like · all on foot","睡个懒觉，随意逛逛，随时回酒店休息 · 步行即可")],
+ ["19:00",T("Abendessen mit Zhu","Dinner with Zhu","与朱家晚餐"),"",T("Ort folgt","Place to follow","地点待定")]]],
+["2026-12-25","bj",[
+ ["11:00",T("Verbotene Stadt – kurze Runde (ca. 2 Std.)","Forbidden City – short visit (about 2 h)","故宫——精华路线（约2小时）"),"故宫博物院 · 午门入口",T("Mitten durch: drei große Hallen, innere Paläste, Kaisergarten – warm anziehen! Ausgang im Norden (神武门) oder abkürzen über das Osttor (东华门) · danach Mittagessen in der Nähe · 🎟 Buchen: Fr 18.12., 20:00 (WeChat 故宫博物院), Ersatz 19.12.","Straight up the middle: three great halls, inner palaces, Imperial Garden – dress warmly! Exit at the north gate (神武门) or cut it short via the east gate (东华门) · lunch nearby afterwards · 🎟 Book: Fri 18 Dec, 20:00 (WeChat 故宫博物院), backup 19 Dec","走中轴线：三大殿、后三宫、御花园，注意保暖！从北门（神武门）出，或从东华门提前出 · 之后附近午餐 · 🎟 抢票：12月18日（周五）20:00（微信“故宫博物院”），备用19日")],
+ ["14:00",T("Zurück im Hotel, ausruhen","Back at the hotel to rest","回酒店休息"),"北京泛太平洋酒店",T("Taxi vom Nordausgang ca. 15–20 Min.","Taxi from the north exit, about 15–20 min","从北门打车约15–20分钟")],
+ ["17:00",T("Weihnachtsessen im Westin","Christmas dinner at the Westin","威斯汀圣诞晚餐"),"北京金融街威斯汀大酒店",T("Ca. 15 Min. zu Fuß vom Hotel","About 15 min walk from the hotel","距酒店步行约15分钟")],
+ ["20:00",T("Weihnachten feiern bei TTs Mama und Papa zu Hause","Celebrate Christmas at TT's parents' home","在TT爸爸妈妈家过圣诞"),"万科紫苑D区 · 丰台区兴景路299号",T("Ca. 30 Min. mit dem Auto","About 30 min by car","车程约30分钟")]]],
+["2026-12-26","bj",[
+ ["14:00",T("Qianmen: Hutongs, Streetfood & Shopping","Qianmen: hutongs, street food & shopping","前门：胡同、北京小吃、逛街"),"前门大街 · 大栅栏",T("Altes Peking: Fußgängerstraße, enge Gassen, traditionelle Läden (Seide, Tee, Stoffschuhe) und Snacks wie kandierte Früchte am Spieß · in der Dämmerung leuchten die Laternen · keine Tickets nötig · Auto ca. 15 Min. / U-Bahn Linie 2 bis 前门","Old Beijing: pedestrian street, narrow lanes, traditional shops (silk, tea, cloth shoes) and snacks like candied fruit on a stick · lanterns light up at dusk · no tickets needed · about 15 min by car / Subway Line 2 to 前门","老北京风情：步行街、胡同、老字号（瑞蚨祥、张一元、内联升）和冰糖葫芦等小吃 · 傍晚华灯初上 · 无需门票 · 车程约15分钟 / 地铁2号线至前门")]]],
+["2026-12-27","xa",[
+ ["07:45",T("Abfahrt vom Hotel zum Bahnhof","Leave the hotel for the station","从酒店出发去火车站"),"北京西站 Beijing West",T("Hotel auschecken · alle Reisepässe mitnehmen","Check out · bring all passports","退房 · 带好所有护照")],
+ ["09:10",T("Schnellzug nach Xi'an (1. Klasse)","High-speed train to Xi'an (first class)","高铁前往西安（一等座）"),"G969 · 09:10 → 15:07",T("Reiseleiterin Vivian holt uns ab","Guide Vivian meets us","导游齐薇接站")],
+ ["15:30",T("Stadtmauer & Muslimisches Viertel","City Wall & Muslim Quarter","古城墙、回民街"),"西安城墙 · 回民街",T("Abendessen im Viertel","Dinner in the quarter","在回民街吃晚饭")]]],
+["2026-12-28","xa",[
+ ["08:30",T("Terrakotta-Armee","Terracotta Warriors","兵马俑"),"秦始皇帝陵博物院",T("Mit Elektro-Shuttle und Audioguide","With shuttle cart and audio guide","含电瓶车和讲解耳机")],
+ ["14:30",T("Große Wildganspagode","Big Wild Goose Pagoda","大雁塔"),"大雁塔",""],
+ ["18:00",T("Lichterstraße Datang Everbright City","Datang Everbright City by night","大唐不夜城夜游"),"大唐不夜城",""]]],
+["2026-12-29","xa",[
+ ["09:00",T("Shaanxi-Geschichtsmuseum","Shaanxi History Museum","陕西历史博物馆"),"陕西历史博物馆",""],
+ ["15:04",T("Schnellzug zurück nach Peking","High-speed train back to Beijing","高铁返回北京"),"G662 · 15:04 → 20:35",""],
+ ["21:15",T("Zurück im Hotel, Check-in","Back at the hotel, check-in","回到酒店入住"),"北京泛太平洋酒店",""]]],
+["2026-12-30","bj",[
+ ["12:00",T("Bummeln in Sanlitun & Spa","Stroll Sanlitun & spa","三里屯逛街、SPA"),"三里屯太古里 Taikoo Li",T("Spa wird noch ausgesucht","Spa still to be chosen","SPA待定")]]],
+["2026-12-31","bj",[
+ ["16:30",T("Gemeinsam im Supermarkt einkaufen","Supermarket trip together","一起逛超市"),"永辉超市 鲁谷店",T("Ein echter chinesischer Supermarkt","A real Chinese supermarket","体验地道的中国超市")],
+ ["",T("Silvester feiern bei TTs Mama und Papa zu Hause","New Year's Eve at TT's parents' home","在TT爸爸妈妈家跨年"),"万科紫苑D区 · 丰台区兴景路299号",""]]],
+["2027-01-01","bj",[
+ ["15:00",T("Kunstviertel 798","798 Art District","798艺术区"),"798艺术区 · 尤伦斯当代艺术中心 UCCA",T("Galerien in alten Fabrikhallen · Auto 35–45 Min. · 🎟 Viertel frei; UCCA-Tickets per WeChat oder an der Kasse (60+ ermäßigt)","Galleries in old factory halls · 35–45 min by car · 🎟 District is free; UCCA tickets via WeChat or at the desk (60+ discount)","老厂房里的画廊 · 车程35–45分钟 · 🎟 园区免费；UCCA门票微信或现场购买（60岁以上优惠）")]]],
+["2027-01-02","bj",[
+ ["14:00",T("Tanzdrama 《栋梁》","Dance drama 《栋梁》","舞剧《栋梁》"),"国家大剧院 歌剧院 NCPA",T("Einlass ab ca. 12:30 · Ausweis mitnehmen · 🎟 Tickets schon gekauft","Doors from about 12:30 · bring ID · 🎟 Tickets already bought","约12:30开始入场 · 携带证件 · 🎟 已购票")]]],
+["2027-01-03","bj",[
+ ["10:00",T("Roboter-Kaufhaus in Yizhuang","Robot Mall in Yizhuang","亦庄机器人大世界"),"机器人大世界 · 亦庄",T("Roboter zum Anschauen & Robo-Restaurant · Auto 45–60 Min. · 🎟 ¥98 p.P., geführte Runde ca. 1 Std. Buchen: Do 31.12., 18:00 (WeChat 亦庄机器人) – TT bucht, max. 3 Personen pro Buchung, Reisepass mitbringen","Robots to try & a robot restaurant · 45–60 min by car · 🎟 ¥98 pp, guided ~1 h slot. Book: Thu 31 Dec, 18:00 (WeChat 亦庄机器人) – TT books, max 3 people per booking, bring passports","机器人体验和机器人餐厅 · 车程45–60分钟 · 🎟 ¥98/人，讲解场次约1小时。预约：12月31日（周四）18:00放票（微信“亦庄机器人”）——TT代约，每单最多3人，外籍需带护照")]]],
+["2027-01-04","bj",[
+ ["10:00",T("Sommerpalast","Summer Palace","颐和园"),"颐和园",T("Flache Wege am See · Auto 35–45 Min. · 🎟 Buchen: ab Mo 28.12., 21:00 (WeChat 颐和园官方在线购票) · ab 60 J. mit Pass gratis","Flat lakeside paths · 35–45 min by car · 🎟 Book: from Mon 28 Dec, 21:00 (WeChat 颐和园官方在线购票) · free for 60+ with passport","湖边路平 · 车程35–45分钟 · 🎟 预约：12月28日21:00起（微信“颐和园官方在线购票”）· 60岁以上外籍游客凭护照免票")],
+ ["18:00",T("Abendessen mit Zhu","Dinner with Zhu","与朱家晚餐"),"",T("Ort folgt","Place to follow","地点待定")]]],
+["2027-01-05","bj",[
+ ["10:00",T("Kunstmuseum oder Militärmuseum (noch offen)","National Art Museum of China or Military Museum (tbd)","中国美术馆 或 军事博物馆（待定）"),"中国美术馆 · 五四大街1号 / 中国人民革命军事博物馆 · 复兴路9号",T("Beide kostenlos mit Reisepass · Kunstmuseum: klassische chinesische Malerei, Auto 15–20 Min. · 🎟 Buchen: Di 29.12., 16:00 (WeChat 中国美术馆) · Militärmuseum: U-Bahn Linie 1 direkt, ca. 15 Min. · 🎟 Buchen: ab Mo 28.12. (WeChat 军事博物馆票务预约)","Both free with passports · Art Museum: classic Chinese painting, 15–20 min by car · 🎟 Book: Tue 29 Dec, 16:00 (WeChat 中国美术馆) · Military Museum: Subway Line 1 direct, about 15 min · 🎟 Book: from Mon 28 Dec (WeChat 军事博物馆票务预约)","均凭护照免费 · 美术馆：中国传统书画，车程15–20分钟 · 🎟 预约：12月29日（周二）16:00（微信“中国美术馆”）· 军博：地铁1号线直达约15分钟 · 🎟 预约：12月28日起（微信“军事博物馆票务预约”）")],
+ ["17:00",T("Abschiedsessen","Farewell dinner","送别晚宴"),"",T("Ort folgt","Place to follow","地点待定")],
+ ["~24:00",T("Abfahrt zum Flughafen","Leave for the airport","出发去机场"),"首都机场T2航站楼",T("Zimmer bis zur Abfahrt nutzbar · Auto ca. 30–35 Min.","Rooms available until we leave · about 30–35 min by car","出发前可一直使用房间 · 车程约30–35分钟")]]],
+["2027-01-06","bj",[
+ ["03:20",T("Rückflug nach Berlin","Flight back to Berlin","返回柏林"),"HU 489 · PEK T2 → BER",T("Ankunft 06:40 in Berlin","Arrives Berlin 06:40","柏林时间06:40抵达")]]]
+];
+const TIPS=[
+[T("Wetter","Weather","天气"),T("Kalt und trocken: tagsüber ca. +2 °C, nachts bis −7 °C, oft sonnig aber windig. Mütze, Handschuhe, gute Schuhe.","Cold and dry: about +2 °C by day, down to −7 °C at night, often sunny but windy. Hat, gloves, good shoes.","寒冷干燥：白天约2°C，夜间可达−7°C，晴朗但有风。请备好帽子、手套和舒适的鞋。")],
+[T("Reisepass","Passports","护照"),T("Immer dabei haben – für Museen, Züge und Theater wird er kontrolliert.","Always carry them – they are checked at museums, trains and the theatre.","请随身携带——博物馆、火车站和剧院都需要查验。")],
+[T("Taxi","Taxis","打车"),T("Die chinesischen Namen auf dieser Seite einfach dem Fahrer zeigen.","Just show the driver the Chinese names on this page.","把本页的中文地名给司机看即可。")],
+[T("Montags","Mondays","周一"),T("Viele Museen und Galerien haben montags geschlossen – das ist schon eingeplant.","Many museums and galleries close on Mondays – already planned around.","很多博物馆和画廊周一闭馆——行程已避开。")]
+];
+const W=(de,en,zh)=>({w:T(de,en,zh)});
+const LK={
+"Joy City":W("Xidan","Xidan","西单"),
+"National Museum of China":W("Chinesisches Nationalmuseum","National Museum of China","中国国家博物馆"),
+"Tiananmen":W("Platz des Himmlischen Friedens","Tiananmen Square","天安门广场"),
+"Qianmen":W("Qianmen","Qianmen","前门大街"),
+"Xidan":W("Xidan","Xidan","西单"),
+"National Art Museum of China":W("Chinesisches Nationalmuseum der Schönen Künste","National Art Museum of China","中国美术馆"),
+"Forbidden City":W("Verbotene Stadt","Forbidden City","故宫"),
+"City Wall & Muslim Quarter":W("Stadtmauer von Xi’an","Fortifications of Xi'an","西安城墙"),
+"Terracotta Warriors":W("Terrakotta-Armee","Terracotta Army","兵马俑"),
+"Big Wild Goose Pagoda":W("Große Wildganspagode","Giant Wild Goose Pagoda","大雁塔"),
+"Datang Everbright City":W("Datang Everbright City","Datang Everbright City","大唐不夜城"),
+"Shaanxi History Museum":W("Historisches Museum Shaanxi","Shaanxi History Museum","陕西历史博物馆"),
+"Sanlitun":W("Sanlitun","Sanlitun","三里屯"),
+"798 Art District":W("798 Art Zone","798 Art Zone","798艺术区"),
+"Dance drama":W("Nationales Zentrum für Darstellende Künste","National Centre for the Performing Arts (China)","国家大剧院"),
+"Robot Mall":{u:"https://english.beijing.gov.cn/latest/news/202508/t20250812_4171265.html"},
+"Summer Palace":W("Sommerpalast","Summer Palace","颐和园"),
+"Military Museum":W("Militärmuseum der Chinesischen Volksrevolution","Military Museum of the Chinese People's Revolution","中国人民革命军事博物馆"),
+"Supermarket trip":{u:"https://www.news.cn/food/20250826/1ad96ef426004cf0b5930a718f0151a3/c.html"},
+"Hotel check-in":{u:"https://www.panpacific.com/beijing"},
+"Back at the hotel":{u:"https://www.panpacific.com/beijing"},
+"Massage at the hotel":{u:"https://www.panpacific.com/beijing"}
+};
+const MORE={de:"Mehr erfahren",en:"Learn more",zh:"了解更多"};
+const FOTO={de:"Fotos",en:"Photos",zh:"图片"};
+const PQ={"National Museum of China":"中国国家博物馆 National Museum of China","Tiananmen":"天安门广场 夜景 Tiananmen Square night","Qianmen":"前门大街 大栅栏 Qianmen Dashilan","Xidan":"西单 Xidan Beijing street","Joy City":"西单大悦城 Xidan Joy City Beijing","National Art Museum of China":"中国美术馆 National Art Museum of China","Forbidden City":"Forbidden City Beijing winter","City Wall & Muslim Quarter":"Xi'an city wall Muslim Quarter","Terracotta Warriors":"Terracotta Army Xi'an","Big Wild Goose Pagoda":"Big Wild Goose Pagoda Xi'an","Datang Everbright City":"大唐不夜城 Datang Everbright City night","Shaanxi History Museum":"Shaanxi History Museum","Sanlitun":"Sanlitun Taikoo Li Beijing","798 Art District":"798 Art District Beijing","Dance drama":"国家大剧院 National Centre for the Performing Arts Beijing","Robot Mall":"亦庄 机器人大世界 Robot Mall Beijing","Summer Palace":"Summer Palace Beijing winter","Military Museum":"Military Museum of the Chinese People's Revolution Beijing","Supermarket trip":"永辉超市 鲁谷店","Hotel check-in":"北京泛太平洋酒店 Pan Pacific Beijing","Back at the hotel":"北京泛太平洋酒店 Pan Pacific Beijing","Christmas dinner":"北京金融街威斯汀大酒店 Westin Beijing Financial Street"};
+// Chinese view: links that open in mainland China (cn.bing.com, Baidu Baike) instead of Bing/Wikipedia
+const link=(i,l)=>{let s="";const zh=l==="zh";const p=Object.keys(PQ).find(k=>i[1].en.includes(k));if(p)s+=` <a class="mo" href="${esc((zh?"https://cn.bing.com":"https://www.bing.com")+"/images/search?q="+encodeURIComponent(PQ[p]))}" target="_blank" rel="noopener">${esc(FOTO[l])} ↗</a>`;const k=Object.keys(LK).find(k=>i[1].en.includes(k));if(k){const v=LK[k];const u=v.u||(zh?`https://baike.baidu.com/item/${encodeURIComponent(v.w.zh)}`:`https://${l}.wikipedia.org/w/index.php?search=${encodeURIComponent(v.w[l])}&go=Go`);s+=` <a class="mo" href="${esc(u)}" target="_blank" rel="noopener">${esc(MORE[l])} ↗</a>`}return s};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function dt(s,l){const[y,m,d]=s.split("-").map(Number);const x=new Date(y,m-1,d);const w=L[l].wd[x.getDay()];return l==="zh"?{n:d,w:`${m}月${d}日 ${w}`}:{n:d,w:`${w} · ${l==="de"?d+". ":""}${L[l].mo[m-1]}${l==="en"?" "+d:""} ${y}`}}
+function render(l){
+ const t=L[l];document.documentElement.lang=l==="zh"?"zh-CN":l;
+ $("h1").textContent=t.h1;$("sub").textContent=t.sub;$("th").textContent=t.th;$("foot").textContent=t.foot;
+ for(const b of document.querySelectorAll(".langs button"))b.setAttribute("aria-pressed",b.dataset.l===l);
+ $("facts").innerHTML=t.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
+ $("nav").innerHTML=D.map(d=>{const x=dt(d[0],l);return `<a href="#d${d[0]}" class="${d[1]==="xa"?"x":""}">${esc(l==="zh"?x.w.split(" ")[0]:x.n+" "+(l==="zh"?"":t.mo[+d[0].slice(5,7)-1]))}</a>`}).join("");
+ $("days").innerHTML=D.map(d=>{const x=dt(d[0],l);
+  const items=d[2].length?d[2].map(i=>`<li><span class="t">${esc(i[0])}</span><div><div class="ti">${esc(i[1][l])}</div>${i[2]?`<div class="pl">${esc(i[2])}</div>`:""}<div class="nt">${i[3]?esc(i[3][l]):""}${link(i,l)}</div></div></li>`).join(""):`<li><span class="t"></span><div class="free">${esc(t.free)}</div></li>`;
+  return `<section class="day" id="d${d[0]}"><div class="dh"><div class="n">${x.n}</div><div class="w">${esc(x.w)}</div>${d[1]==="xa"?`<span class="tag">${esc(t.xa)}</span>`:`<div class="city">${esc(t.bj)}</div>`}</div><ol>${items}</ol></section>`}).join("");
+ $("tips").innerHTML=TIPS.map(p=>`<div><h3>${esc(p[0][l])}</h3><p>${esc(p[1][l])}</p></div>`).join("");
+ try{localStorage.setItem("itin-lang",l)}catch(e){}
+ try{if(location.hash!=="#"+l&&!location.hash.startsWith("#d"))history.replaceState(null,"","#"+l)}catch(e){}
+}
+const pick=()=>{const h=location.hash.slice(1);if(L[h])return h;try{const s=localStorage.getItem("itin-lang");if(L[s])return s}catch(e){}return "de"};
+for(const b of document.querySelectorAll(".langs button"))b.addEventListener("click",()=>render(b.dataset.l));
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(L[h])render(h)});
+render(pick());
+}
+</script>
+</body>
+</html>
